@@ -1,0 +1,1 @@
+VWRI's legacy support copy of Halcyon, maintained by the Galaxion Legacy Support Work Group. Based on Halcyon's original wiki: see [Credits](Credits). Security problems: see `SECURITY.md`, never a public issue.
