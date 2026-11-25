@@ -3,6 +3,7 @@
 * [Home](Home)
 * Setting up
   * [Installation](Installation)
+  * [What Each Part Does](What-Each-Part-Does)
   * [Configuration](Configuration)
   * [Command-line Switches](Command-line-Switches)
 * Building

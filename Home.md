@@ -9,6 +9,7 @@ Halcyon is a virtual-world server: it runs the regions of a grid that people vis
 | If you want to… | Read |
 | --- | --- |
 | Understand the parts of a Halcyon grid and set one up | [Installation](Installation) |
+| Find out what each part of Halcyon does and where its code is | [What Each Part Does](What-Each-Part-Does) |
 | Set up `Halcyon.ini`, regions and the economy | [Configuration](Configuration) |
 | Build Halcyon from source | [Development](Development) |
 | Look up the region server's command-line options | [Command-line Switches](Command-line-Switches) |
